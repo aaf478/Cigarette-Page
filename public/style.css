@@ -1,0 +1,19 @@
+        body {
+            background-color: blanchedalmond;
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .cigarette-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        .cigarette-item h3 {
+            margin-top: 0;
+            text-transform: uppercase;
+        }
